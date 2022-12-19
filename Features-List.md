@@ -6,3 +6,14 @@
 * Users can log out account anytime and redirect to the landing page.
 
 ## Spots
+* Users can create spots and see it appear on the home page.
+* Spots can be edited only if the current user is the owner.
+* Spots can be deleted only if the current user is the owner.
+* Spots have ratings and reviews.
+
+## Reviews
+* Reviews can be written for spots.
+* Owners can not write a review for their own spot.
+* Users can only write one review per spot.
+* Users can edit or delete their own reviews.
+* Reviews must have star ratings from 1 to 5.
